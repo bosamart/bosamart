@@ -1,30 +1,17 @@
 # Hi, I'm SAM ATH BO 👋
 
-IP Network Engineer based in Cambodia — 8 years building and operating service-provider core networks at **Metfone**, now IP Network Operations at **Telcotech**.
-
-Direction: **AI-powered network engineer** — carrier-scale networking experience, multiplied by automation and AI. Not replacing the network engineer with AI; making one engineer count for more.
+IP Network Engineer based in Cambodia — 8 years building and operating service-provider core networks.
 
 ---
 
 ## 🌐 Networking Background
 
-- **Experience:** MPLS core networks — L2 VPN (VPWS, VPLS), L3 VPN (MP-BGP VPNv4), transport operations at Metfone
+- **Experience:** MPLS core networks — L2 VPN (VPWS, VPLS), L3 VPN (MP-BGP VPNv4), transport operations
 - **Deep dives:** Segment Routing (SR-MPLS, SRv6, TI-LFA, SR-TE), EVPN, DC fabrics (VXLAN EVPN)
 - **Platforms:** Cisco IOS XR, NX-OS · EVE-NG labs
 
 **Protocols:**
 `IS-IS` · `BGP` · `MPLS` · `SR-MPLS` · `SRv6` · `EVPN` · `VXLAN` · `L3VPN` · `L2VPN`
-
----
-
-## 🧭 Where I'm Heading
-
-| Step | Focus |
-|------|-------|
-| **Now** | Core routing depth — BGP, IS-IS: the *why*, not just the config |
-| **Next** | Linux + network automation — Python, Netmiko/NAPALM, Ansible |
-| **Then** | AI agents on network ops — fault analysis, config generation, monitoring |
-| **Always** | AI-assisted daily operations — documentation, troubleshooting, runbooks |
 
 ---
 
@@ -63,7 +50,7 @@ A 6-phase lab on a dual-homed AS with two upstream ISPs — the goal is to expla
 
 ## 🤖 AI & Automation
 
-Using AI aggressively as a working tool, not a buzzword: documentation, troubleshooting analysis, lab design, and study — moving toward LLM agents that read network state and assist operations.
+Using AI aggressively as a working tool, not a buzzword: documentation, troubleshooting analysis, lab design, and study.
 
 - AI-assisted network operations (Claude workflows, daily ops)
 - Python for network automation (Netmiko/NAPALM, in progress)
@@ -75,4 +62,3 @@ Using AI aggressively as a working tool, not a buzzword: documentation, troubles
 ## 📫 Contact
 
 - GitHub: [@bosamart](https://github.com/bosamart)
-- Email: bosamart@gmail.com
