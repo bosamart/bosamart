@@ -46,20 +46,20 @@ A 7-phase lab building a service-provider core from scratch — no LDP, no RSVP-
 | 6 | L3VPN over SRv6 (uDT4) |
 | 7 | EVPN-VPWS L2VPN over SR-MPLS and SRv6 (uDX2) |
 
-### [MPLS Traffic Engineering on Cisco IOS XRv9000 — EVE-NG](https://github.com/bosamart/xrv9000-mpls-te-lab)
+### [Advanced BGP on Cisco IOS XRv9000 — EVE-NG](https://github.com/bosamart/BGP-Advanced)
 
-A 6-phase lab on the transport generation *before* Segment Routing — RSVP-TE and LDP — because you can't appreciate SR until you've felt RSVP-TE's state problem.
+A 6-phase lab on a dual-homed AS with two upstream ISPs — the goal is to explain *why* each route wins.
 
 | Phase | Topic |
 |-------|-------|
-| 1 | IS-IS baseline |
-| 2 | MPLS LDP label distribution |
-| 3 | RSVP-TE explicit-path tunnels |
-| 4 | CSPF and autoroute announce |
-| 5 | Fast Reroute (FRR) protection |
-| 6 | L3VPN over MPLS-TE |
+| 1 | IGP baseline |
+| 2 | iBGP and eBGP sessions |
+| 3 | Route reflectors |
+| 4 | Best-path selection |
+| 5 | Communities and AS-path prepending |
+| 6 | Prefix filtering, RPKI and failover |
 
-### [VXLAN EVPN Fabric on Cisco Nexus 9000v — EVE-NG-(building)](https://github.com/bosamart/VXLAN-EVPN-L3-Fabric)
+### [VXLAN EVPN Fabric on Cisco Nexus 9000v — EVE-NG](https://github.com/bosamart/Cisco-NXOS-VXLAN-EVPN-Fabric-Lab)
 
 Spine-leaf DC fabric: OSPF underlay, MP-BGP EVPN overlay with spine route reflectors, VTEP/NVE, L2VNI extension — including the eBGP-overlay lessons learned the hard way.
 
