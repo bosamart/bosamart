@@ -59,12 +59,6 @@ A 6-phase lab on a dual-homed AS with two upstream ISPs — the goal is to expla
 | 5 | Communities and AS-path prepending |
 | 6 | Prefix filtering, RPKI and failover |
 
-### [VXLAN EVPN Fabric on Cisco Nexus 9000v — EVE-NG](https://github.com/bosamart/Cisco-NXOS-VXLAN-EVPN-Fabric-Lab)
-
-Spine-leaf DC fabric: OSPF underlay, MP-BGP EVPN overlay with spine route reflectors, VTEP/NVE, L2VNI extension — including the eBGP-overlay lessons learned the hard way.
-
-**Sequel in progress:** L3 fabric — L3VNI, symmetric IRB, distributed anycast gateway, tenant VRF, EVPN Type-5 border leaf. Public after full verification.
-
 ---
 
 ## 🤖 AI & Automation
