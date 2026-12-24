@@ -1,6 +1,6 @@
 # Hi, I'm SAM ATH BO 👋
 
-IP Network Engineer based in Cambodia — 8 years building and operating service-provider core networks.
+IP Network Engineer based in Cambodia.
 
 ---
 
@@ -48,13 +48,12 @@ A 6-phase lab on a dual-homed AS with two upstream ISPs — the goal is to expla
 
 ---
 
-## 🤖 AI & Automation
+## 🤖 AI
 
 Using AI aggressively as a working tool, not a buzzword: documentation, troubleshooting analysis, lab design, and study.
 
 - AI-assisted network operations (Claude workflows, daily ops)
-- Python for network automation (Netmiko/NAPALM, in progress)
-- Linux foundations for automation and monitoring
+- Small network tools, written by AI, checked by me
 - Git/GitHub for everything you see here
 
 ---
